@@ -1,0 +1,7 @@
+duckdb
+pandas
+pyarrow
+requests
+dbt-core
+dbt-duckdb
+sqlfluff
